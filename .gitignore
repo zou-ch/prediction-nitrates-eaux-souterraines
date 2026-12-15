@@ -1,0 +1,27 @@
+# Données (non publiées, voir data/README.md)
+data/*
+!data/README.md
+input/
+output/
+*.txt
+!requirements.txt
+*.csv
+*.csv.gz
+*.pkl
+*.joblib
+
+# Fichiers générés pour le site
+site/modele.json
+site/donnees.json
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Système
+.DS_Store
+Thumbs.db
